@@ -1,1 +1,349 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoCash - Redesign Demo</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #222222;
+            min-height: 100vh;
+        }
+
+        /* Permanent demo disclaimer */
+
+        .demo-banner {
+            background: #eaf3ff;
+            color: #164b7a;
+            padding: 10px;
+            text-align: center;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        /* Header */
+
+        .header {
+            text-align: center;
+            padding: 35px 15px 55px;
+        }
+
+        .logo {
+            font-size: 43px;
+            font-weight: 800;
+            letter-spacing: -2px;
+            margin-bottom: 16px;
+        }
+
+        .logo .eco {
+            color: #0869b2;
+        }
+
+        .logo .cash {
+            color: #e3423c;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            font-weight: 700;
+        }
+
+        /* Main blue section */
+
+        .login-section {
+            background: #0869b2;
+            min-height: 65vh;
+            padding: 40px 22px 60px;
+            border-radius: 55px 55px 0 0;
+            text-align: center;
+        }
+
+        /* White panel */
+
+        .login-panel {
+            background: #ffffff;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            padding: 30px;
+            border-radius: 22px;
+            box-shadow: 0 5px 15px #003b6420;
+        }
+
+        /* Zimbabwe country code */
+
+        .phone-display {
+            height: 75px;
+            border: 2px solid #075493;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+            gap: 22px;
+            text-align: left;
+        }
+
+        .flag {
+            font-size: 30px;
+        }
+
+        .country-code {
+            font-size: 25px;
+            font-weight: 400;
+        }
+
+        /* Decorative PIN boxes */
+
+        .pin-label {
+            font-size: 23px;
+            color: #444444;
+            margin: 30px 0 22px;
+        }
+
+        .pin-boxes {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+        }
+
+        .pin-box {
+            width: 88px;
+            height: 88px;
+            border: 3px solid #075493;
+            border-radius: 22px;
+            background: #ffffff;
+        }
+
+        /* Bottom buttons */
+
+        .buttons {
+            max-width: 600px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .action-button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 80px;
+            padding: 12px;
+            background: #ffffff;
+            color: #111111;
+            border-radius: 18px;
+            font-size: 22px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 5px 12px #003b6420;
+        }
+
+        .action-button:hover {
+            background: #f0f6fc;
+        }
+
+        .version {
+            color: #ffffff;
+            font-size: 19px;
+            margin-top: 25px;
+        }
+
+        .terms {
+            color: #ffffff;
+            font-size: 17px;
+            line-height: 1.6;
+            margin-top: 10px;
+        }
+
+        .terms a {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .footer-note {
+            color: #e4f2ff;
+            font-size: 12px;
+            margin-top: 25px;
+        }
+
+        /* Responsive design */
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 38px 15px 65px;
+            }
+
+            .logo {
+                font-size: 39px;
+            }
+
+            .header h1 {
+                font-size: 30px;
+            }
+
+            .login-section {
+                padding: 40px 20px 55px;
+                border-radius: 45px 45px 0 0;
+            }
+
+            .login-panel {
+                padding: 24px;
+            }
+
+            .phone-display {
+                height: 65px;
+                gap: 18px;
+                padding: 0 15px;
+            }
+
+            .country-code {
+                font-size: 23px;
+            }
+
+            .pin-label {
+                font-size: 20px;
+                margin: 28px 0 22px;
+            }
+
+            .pin-boxes {
+                gap: 12px;
+            }
+
+            .pin-box {
+                width: 65px;
+                height: 75px;
+                border-radius: 19px;
+            }
+
+            .buttons {
+                gap: 15px;
+            }
+
+            .action-button {
+                min-height: 70px;
+                font-size: 18px;
+                border-radius: 16px;
+            }
+
+            .version {
+                font-size: 17px;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .login-section {
+                padding: 30px 12px 45px;
+            }
+
+            .login-panel {
+                padding: 18px;
+            }
+
+            .pin-boxes {
+                gap: 8px;
+            }
+
+            .pin-box {
+                width: 55px;
+                height: 65px;
+            }
+
+            .action-button {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+   
+    </div>
+
+    <header class="header">
+
+        <div class="logo">
+            <span class="eco">Eco</span><span class="cash">Cash</span>
+        </div>
+
+        <h1>Login</h1>
+
+    </header>
+
+    <main class="login-section">
+
+        <section class="login-panel">
+
+            <div class="phone-display">
+
+                <span class="flag" aria-hidden="true">🇿🇼</span>
+
+                <span class="country-code">+263</span>
+
+            </div>
+
+            <p class="pin-label">Enter your PIN</p>
+
+            <div class="pin-boxes" aria-label="Decorative PIN boxes">
+
+                <div class="pin-box"></div>
+                <div class="pin-box"></div>
+                <div class="pin-box"></div>
+                <div class="pin-box"></div>
+
+            </div>
+
+        </section>
+
+        <div class="buttons">
+
+            <a
+                class="action-button"
+                href="https://ecocash.co.zw/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Register
+            </a>
+
+            <a
+                class="action-button"
+                href="https://ecocash.co.zw/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Help &amp; Support
+            </a>
+
+        </div>
+
+        <p class="version">2026</p>
+
+        <p class="terms">
+            By signing in you agree to the
+            <a href="https://ecocash.co.zw/">
+                Terms and Conditions
+            </a>
+        </p>
+
+        <p class="footer-note">
+            Static visual concept for website redesign review.
+        </p>
+
+    </main>
+
+</body>
+</html>
